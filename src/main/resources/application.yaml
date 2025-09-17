@@ -15,11 +15,9 @@ spring:
       on-profile: local
   datasource:
     url: jdbc:sqlserver://;serverName=localhost;databaseName=master;encrypt=true;trustServerCertificate=true;sendStringParametersAsUnicode=false
-#    url: jdbc:sqlserver://;serverName=localhost;databaseName=master;encrypt=true;trustServerCertificate=true
     username: SA
-    password: YourStrong!Passw0rd
+    password:
     driverClassName: com.microsoft.sqlserver.jdbc.SQLServerDriver
-#    type: org.springframework.jdbc.datasource.DriverManagerDataSource
 
 #logging:
 #  level:
