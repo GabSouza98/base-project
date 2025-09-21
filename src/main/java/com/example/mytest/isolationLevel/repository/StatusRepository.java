@@ -11,7 +11,6 @@ import org.jdbi.v3.sqlobject.statement.SqlUpdate;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;
-import java.util.Map;
 
 @Repository
 @UseClasspathSqlLocator
@@ -29,25 +28,10 @@ public interface StatusRepository {
 
     @SqlQuery
     @RegisterBeanMapper(StatusDomain.class)
-    StatusDomain findByIdWithRowLock(@Bind("id") Long id);
-
-    @SqlQuery
-    @RegisterBeanMapper(StatusDomain.class)
     StatusDomain findByUuid(@Bind("uuid") String uuid);
 
     @SqlQuery
     @RegisterBeanMapper(StatusDomain.class)
-    StatusDomain findByUuidWithUpdateLock(@Bind("uuid") String uuid);
-
-    @SqlQuery
-    @RegisterBeanMapper(StatusDomain.class)
-    StatusDomain findByUuidWithHoldLock(@Bind("uuid") String uuid);
-
-    @SqlQuery
-    @RegisterBeanMapper(StatusDomain.class)
     List<StatusDomain> findAllByUuid(@Bind("uuid") String uuid);
-
-    @SqlQuery
-    Map<String, String> findStatistics(@Bind("uuid") String uuid);
 
 }

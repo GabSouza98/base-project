@@ -16,7 +16,7 @@ spring:
   datasource:
     url: jdbc:sqlserver://;serverName=localhost;databaseName=master;encrypt=true;trustServerCertificate=true;sendStringParametersAsUnicode=false
     username: SA
-    password:
+    password: YourStrong!Passw0rd
     driverClassName: com.microsoft.sqlserver.jdbc.SQLServerDriver
 
 #logging:
